@@ -1,0 +1,11 @@
+C:\Users\Ngoc Tram\OneDrive\Documents\BTTL\LTWin\Project4\Project4\bin\Debug\Project4.exe.config
+C:\Users\Ngoc Tram\OneDrive\Documents\BTTL\LTWin\Project4\Project4\bin\Debug\Project4.exe
+C:\Users\Ngoc Tram\OneDrive\Documents\BTTL\LTWin\Project4\Project4\bin\Debug\Project4.pdb
+C:\Users\Ngoc Tram\OneDrive\Documents\BTTL\LTWin\Project4\Project4\obj\Debug\Project4.csproj.AssemblyReference.cache
+C:\Users\Ngoc Tram\OneDrive\Documents\BTTL\LTWin\Project4\Project4\obj\Debug\Project4.Form1.resources
+C:\Users\Ngoc Tram\OneDrive\Documents\BTTL\LTWin\Project4\Project4\obj\Debug\Project4.Properties.Resources.resources
+C:\Users\Ngoc Tram\OneDrive\Documents\BTTL\LTWin\Project4\Project4\obj\Debug\Project4.csproj.GenerateResource.cache
+C:\Users\Ngoc Tram\OneDrive\Documents\BTTL\LTWin\Project4\Project4\obj\Debug\Project4.csproj.CoreCompileInputs.cache
+C:\Users\Ngoc Tram\OneDrive\Documents\BTTL\LTWin\Project4\Project4\obj\Debug\Project4.exe
+C:\Users\Ngoc Tram\OneDrive\Documents\BTTL\LTWin\Project4\Project4\obj\Debug\Project4.pdb
+C:\Users\Ngoc Tram\OneDrive\Documents\BTTL\LTWin\Project4\Project4\obj\Debug\Project4.exe.config
